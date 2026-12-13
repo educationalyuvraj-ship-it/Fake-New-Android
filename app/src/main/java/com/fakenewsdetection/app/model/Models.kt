@@ -300,48 +300,48 @@ object AppContent
     val quizItems = listOf(
         QuizItem(
             "WhatsApp Forward",
-            ""URGENT!! All schools in the district are closed tomorrow due to an unannounced order. Forward to all parents immediately!!"",
-            ""अर्जेंट!! जिले के सभी स्कूल कल गुप्त आदेश के कारण बंद रहेंगे। तुरंत सभी अभिभावकों को फॉरवर्ड करें!!"",
+            "URGENT!! All schools in the district are closed tomorrow due to an unannounced order. Forward to all parents immediately!!",
+            "अर्जेंट!! जिले के सभी स्कूल कल गुप्त आदेश के कारण बंद रहेंगे। तुरंत सभी अभिभावकों को फॉरवर्ड करें!!",
             true,
             "Fake! Official school closures come from verified district or school portals — never anonymous 'forward immediately' chains.",
             "फेक! स्कूल बंद होने की आधिकारिक सूचना हमेशा जिला प्रशासन या स्कूल पोर्टल से आती है।"
         ),
         QuizItem(
             "Official News Bulletin",
-            ""The Municipal Corporation announced on Wednesday that water supply maintenance in Sector 4 will take place between 2:00 PM and 5:00 PM, per official notice #MC-204."",
-            ""नगर निगम ने बुधवार को आधिकारिक नोटिस #MC-204 में बताया कि सेक्टर 4 में दोपहर 2 से 5 बजे तक जल आपूर्ति रखरखाव होगा।"",
+            "The Municipal Corporation announced on Wednesday that water supply maintenance in Sector 4 will take place between 2:00 PM and 5:00 PM, per official notice #MC-204.",
+            "नगर निगम ने बुधवार को आधिकारिक नोटिस #MC-204 में बताया कि सेक्टर 4 में दोपहर 2 से 5 बजे तक जल आपूर्ति रखरखाव होगा।",
             false,
             "Real! Cites a specific official authority, clear time window, and verifiable notice reference.",
             "असली! इसमें स्पष्ट आधिकारिक संस्था, निश्चित समय और नोटिस संख्या दी गई है।"
         ),
         QuizItem(
             "Social Media Post",
-            ""SHOCKING! Scientists confirm smartphones will automatically shut down for 48 hours tonight due to cosmic rays. Share before this post gets deleted!"",
-            ""चौंकाने वाला! वैज्ञानिकों ने पुष्टि की कि कॉस्मिक किरणों से आज रात सभी फोन 48 घंटे बंद रहेंगे। डिलीट होने से पहले शेयर करें!"",
+            "SHOCKING! Scientists confirm smartphones will automatically shut down for 48 hours tonight due to cosmic rays. Share before this post gets deleted!",
+            "चौंकाने वाला! वैज्ञानिकों ने पुष्टि की कि कॉस्मिक किरणों से आज रात सभी फोन 48 घंटे बंद रहेंगे। डिलीट होने से पहले शेयर करें!",
             true,
             "Fake! Uses sensational fear and vague 'Scientists' attribution with zero named agencies.",
             "फेक! इसमें डर पैदा करने वाले शब्द और बिना किसी नामित संस्था का अस्पष्ट दावा है।"
         ),
         QuizItem(
             "University Notice",
-            ""B.Tech CSE semester examination timetables have been published on the university exam portal. Students are advised to download admit cards by Friday."",
-            ""बी.टेक सीएसई सेमेस्टर परीक्षा की समय-सारिणी विश्वविद्यालय पोर्टल पर जारी कर दी गई है। छात्र शुक्रवार तक प्रवेश पत्र डाउनलोड करें।"",
+            "B.Tech CSE semester examination timetables have been published on the university exam portal. Students are advised to download admit cards by Friday.",
+            "बी.टेक सीएसई सेमेस्टर परीक्षा की समय-सारिणी विश्वविद्यालय पोर्टल पर जारी कर दी गई है। छात्र शुक्रवार तक प्रवेश पत्र डाउनलोड करें।",
             false,
             "Real! Directs students to an official verifiable portal using calm, factual language.",
             "असली! यह शांत और तथ्यात्मक भाषा में आधिकारिक पोर्टल से जानकारी जांचने को कहता है।"
         ),
         QuizItem(
             "YouTube Post",
-            ""100% GUARANTEED!! Government giving ₹50,000 cash to every citizen who comments YES and shares this video with 20 friends right now!!!"",
-            ""100% गारंटी!! इस वीडियो को 20 दोस्तों को शेयर करने और YES कमेंट करने वाले हर नागरिक को ₹50,000 मिल रहे हैं!!!"",
+            "100% GUARANTEED!! Government giving ₹50,000 cash to every citizen who comments YES and shares this video with 20 friends right now!!!",
+            "100% गारंटी!! इस वीडियो को 20 दोस्तों को शेयर करने और YES कमेंट करने वाले हर नागरिक को ₹50,000 मिल रहे हैं!!!",
             true,
             "Fake! Engagement-bait scam using impossible financial promises and forced sharing quotas.",
             "फेक! यह एक क्लिकबेट झांसा है जो झूठे पैसों के लालच में शेयर करने को कहता है।"
         ),
         QuizItem(
             "Health Department Update",
-            ""According to the Health Ministry quarterly report, seasonal vaccination drives reached 1.2 million residents across 18 districts last month."",
-            ""स्वास्थ्य मंत्रालय की तिमाही रिपोर्ट के अनुसार, पिछले महीने 18 जिलों में 12 लाख निवासियों का टीकाकरण किया गया।"",
+            "According to the Health Ministry quarterly report, seasonal vaccination drives reached 1.2 million residents across 18 districts last month.",
+            "स्वास्थ्य मंत्रालय की तिमाही रिपोर्ट के अनुसार, पिछले महीने 18 जिलों में 12 लाख निवासियों का टीकाकरण किया गया।",
             false,
             "Real! Contains specific verifiable figures, named official report, and neutral journalistic tone.",
             "असली! इसमें विशिष्ट आंकड़े, आधिकारिक रिपोर्ट का संदर्भ और तटस्थ शैली है।"
