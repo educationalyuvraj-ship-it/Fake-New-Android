@@ -31,22 +31,22 @@ object FakeNewsAnalyzer
 
     private val redRules = listOf(
         PatternRule(
-            Regex("\b(urgent|breaking|shocking|exposed|secret|hidden|conspiracy|miracle|guaranteed|100%\s*confirmed|hoax|banned|alert)\b", RegexOption.IGNORE_CASE),
+            Regex("\\b(urgent|breaking|shocking|exposed|secret|hidden|conspiracy|miracle|guaranteed|100%\\s*confirmed|hoax|banned|alert)\\b", RegexOption.IGNORE_CASE),
             "sensational",
             16
         ),
         PatternRule(
-            Regex("\b(forward\s+(this|to|immediately|now)|share\s+(immediately|right\s+now|before)|before\s+they\s+delete|send\s+to\s+\d+)\b", RegexOption.IGNORE_CASE),
+            Regex("\\b(forward\\s+(this|to|immediately|now)|share\\s+(immediately|right\\s+now|before)|before\\s+they\\s+delete|send\\s+to\\s+\\d+)\\b", RegexOption.IGNORE_CASE),
             "urgency",
             22
         ),
         PatternRule(
-            Regex("\b(doctors\s+hide|big\s+pharma|they\s+don't\s+want\s+you\s+to\s+know|my\s+uncle\s+works|unannounced\s+order|free\s+laptop|click\s+the\s+hidden\s+link)\b", RegexOption.IGNORE_CASE),
+            Regex("\\b(doctors\\s+hide|big\\s+pharma|they\\s+don't\\s+want\\s+you\\s+to\\s+know|my\\s+uncle\\s+works|unannounced\\s+order|free\\s+laptop|click\\s+the\\s+hidden\\s+link)\\b", RegexOption.IGNORE_CASE),
             "unverified",
             20
         ),
         PatternRule(
-            Regex("(!{2,}|\?{2,})"),
+            Regex("(!{2,}|\\?{2,})"),
             "emotion",
             10
         )
@@ -54,12 +54,12 @@ object FakeNewsAnalyzer
 
     private val greenRules = listOf(
         PatternRule(
-            Regex("\b(according\s+to|official\s+statement|bulletin|press\s+release|ministry|department|university|municipal|meteorological|dr\.|director|spokesperson|report|published\s+on)\b", RegexOption.IGNORE_CASE),
+            Regex("\\b(according\\s+to|official\\s+statement|bulletin|press\\s+release|ministry|department|university|municipal|meteorological|dr\\.|director|spokesperson|report|published\\s+on)\\b", RegexOption.IGNORE_CASE),
             "attribution",
             15
         ),
         PatternRule(
-            Regex("\b(\d+(\.\d+)?%|\d{1,2}:\d{2}\s*(am|pm)|monday|tuesday|wednesday|thursday|friday|saturday|sunday|48\s*hours|notice\s*#[a-z0-9-]+|quarterly)\b", RegexOption.IGNORE_CASE),
+            Regex("\\b(\\d+(\\.\\d+)?%|\\d{1,2}:\\d{2}\\s*(am|pm)|monday|tuesday|wednesday|thursday|friday|saturday|sunday|48\\s*hours|notice\\s*#[a-z0-9-]+|quarterly)\\b", RegexOption.IGNORE_CASE),
             "specificity",
             12
         )
@@ -72,7 +72,7 @@ object FakeNewsAnalyzer
     ): AnalysisResult
     {
         val text = rawText.trim()
-        val words = if (text.isEmpty()) emptyList() else text.split(Regex("\s+"))
+        val words = if (text.isEmpty()) emptyList() else text.split(Regex("\\s+"))
         val wordCount = words.size
 
         val upperWords = words.count { w ->

@@ -237,7 +237,7 @@ fun DetectScreen(
                             fontWeight = FontWeight.Bold,
                             fontSize = 14.sp
                         )
-                        val wc = if (inputText.isBlank()) 0 else inputText.trim().split(Regex("\s+")).size
+                        val wc = if (inputText.isBlank()) 0 else inputText.trim().split(Regex("\\s+")).size
                         Text(
                             text = if (isHindi) "$wc शब्द" else "$wc words",
                             fontSize = 12.sp,
